@@ -1,0 +1,9 @@
+streamlit
+yfinance
+ta
+pandas
+plotly
+pyotp
+smartapi-python
+google-genai
+requests
