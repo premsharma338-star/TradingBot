@@ -7,3 +7,5 @@ pyotp
 smartapi-python
 google-genai
 requests
+logzero
+websocket-client
